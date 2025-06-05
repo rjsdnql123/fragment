@@ -1,0 +1,16 @@
+set number
+set relativenumber
+set tabstop=2
+set shiftwidth=2
+set expandtab
+set smartindent
+set hlsearch
+set incsearch
+set ignorecase
+set smartcase
+set nowrap
+set cursorline
+set scrolloff=8
+set signcolumn=yes
+set encoding=utf-8
+syntax on
