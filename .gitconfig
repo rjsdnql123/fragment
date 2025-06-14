@@ -95,3 +95,4 @@
 	a = "!git status -s | fzf -m | awk '{print $2}' | xargs git add"
 	b = "!git branch --sort=-committerdate | fzf | xargs git switch"
 	cp = cherry-pick
+
