@@ -53,3 +53,4 @@ if [ -f "$DOTFILES_DIR/extensions.txt" ]; then
 fi
 
 echo "완료"
+
