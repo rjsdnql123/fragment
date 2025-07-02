@@ -29,3 +29,4 @@ defaults write com.apple.screencapture location "$HOME/Desktop/screenshots"
 
 killall Finder Dock 2>/dev/null || true
 echo "macOS 설정 완료 (일부 설정은 재로그인 후 적용)"
+
